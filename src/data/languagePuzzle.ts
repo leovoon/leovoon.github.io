@@ -216,6 +216,14 @@ const languageRowsByLocale: Record<Locale, LanguageRow[]> = {
       whereItRuns: 'JVM, Android, browser (Kotlin/JS), native (Kotlin Native), iOS (via Kotlin Multiplatform).',
       mentalModel: 'Java that learned from all the ways Java could be dangerous: null separated at compile time, mutable state guarded by defaults, and extension functions that let you pretend the language belongs to you.',
     },
+    {
+      id: 'roc',
+      language: 'Roc',
+      coreQuestion: 'How can a language be fast, functional, and simple to reason about all at once?',
+      philosophy: 'Functional, fast, approachable. Platform for programers: structural types, no runtime surprises, memory managed for you.',
+      whereItRuns: 'Compiled native binary. Runs like Rust or Go binaries on servers, CLI tools, and apps; first release after eight years of development (2026-11-30).',
+      mentalModel: 'A restaurant kitchen with a pure-recipe book: dishes never secretly change the stock, ingredients fit by shape, and the kitchen cleans itself.',
+    },
   ],
   zh: [
     {
@@ -377,6 +385,14 @@ const languageRowsByLocale: Record<Locale, LanguageRow[]> = {
       philosophy: '不再有NPE。冗长是失败。互操作胜过重写。协程胜过回调',
       whereItRuns: 'JVM、Android、浏览器（Kotlin/JS）、原生（Kotlin Native）、iOS（通过Kotlin Multiplatform）',
       mentalModel: '一个从Java的危险中吸取教训的Java：编译时分离null，默认守卫可变状态，扩展函数让你感觉这门语言属于你',
+    },
+    {
+      id: 'roc',
+      language: 'Roc',
+      coreQuestion: '怎样让一门语言同时做到快、函数式、又容易推理？',
+      philosophy: '函数式、快速、亲和。为程序员打造的平台：结构类型、没有运行时意外、内存自动管理',
+      whereItRuns: '编译成本地二进制。像 Rust/Go 一样跑在服务器、CLI 工具和应用程序上；八年开发后的首个版本（2026-11-30）',
+      mentalModel: '一间按纯菜谱运营的厨房：菜绝不会偷偷改动高汤，食材按形状匹配，厨房还会自己收拾',
     },
   ],
 };
