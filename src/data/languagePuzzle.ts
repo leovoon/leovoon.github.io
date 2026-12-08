@@ -296,6 +296,14 @@ const languageRowsByLocale: Record<Locale, LanguageRow[]> = {
       whereItRuns: 'A local prototype runtime with an authority backend and an Uhura client. Validates with spock check; contracts carry forward, runtime stays temporary.',
       mentalModel: 'One constitution for the whole household: the rules and the living arrangements are written in the same book, and the house refuses any change that breaks a law.',
     },
+    {
+      id: 'silk',
+      language: 'Silk',
+      coreQuestion: 'How can people and agents write code together under contracts everyone can read?',
+      philosophy: 'The signature is the contract: every effect function states what it returns, how it can fail (!), and what it needs (?). One owner per value, no hidden heap, no garbage collector.',
+      whereItRuns: 'Compiled native binary via LLVM, or straight to WebAssembly without it. Any host builds for macOS, Linux, Windows, and WASI. Compiler written in Silk, self-hosting. Alpha, built by Julia.',
+      mentalModel: 'A kitchen where every dish arrives with a printed card — what it is, how it can burn, what it borrows — and the head chef hands over every tool by name, then takes it back.',
+    },
   ],
   zh: [
     {
@@ -537,6 +545,14 @@ const languageRowsByLocale: Record<Locale, LanguageRow[]> = {
       philosophy: '一个权威模型承载数据、约束、默认值和操作；体验契约单独存储；原型可以说"不"',
       whereItRuns: '本地原型运行时，含 authority backend 和 Uhura client。用 spock check 验证；契约可以带进生产，运行时保持临时',
       mentalModel: '整个家庭的同一部宪法：规则和生活安排写在同一本书里，任何违反法则的改动都会被房子拒绝',
+    },
+    {
+      id: 'silk',
+      language: 'Silk',
+      coreQuestion: '怎样让人和 agent 在双方都读得懂的契约下一起写代码？',
+      philosophy: '签名即契约：每个 effect 函数都写明返回什么、怎样失败（!）、需要什么（?）。每个值只有一个拥有者，没有隐藏堆，没有 GC',
+      whereItRuns: '通过 LLVM 编译成本地二进制，或不经 LLVM 直接编到 WebAssembly。任何 host 都能为 macOS、Linux、Windows、WASI 构建。编译器用 Silk 写成、自举。Alpha，由 Julia 打造',
+      mentalModel: '一间每道菜都附卡片的厨房——是什么、会怎么糊、借了什么——主厨按名字把工具交出去，再按名字收回来',
     },
   ],
 };
