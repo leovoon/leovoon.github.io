@@ -43,6 +43,7 @@ import {
   type ReactElement,
 } from 'react';
 import {
+  buildPuzzleTiles,
   columnKeys,
   getColumns,
   type ColumnKey,
@@ -1798,34 +1799,7 @@ function LanguagePuzzleBoardView({
 }
 
 export default function LanguagePuzzleTable({ locale }: { locale: Locale }): ReactElement {
-  const [tiles, setTiles] = useState<PuzzleTile[] | null>(null);
-  const [error, setError] = useState<Error | null>(null);
-
-  useEffect(() => {
-    let cancelled = false;
-    setTiles(null);
-    setError(null);
-
-    async function load() {
-      const { getPuzzleTilesFromDb } = await import('../lib/puzzle-db-adapter.js');
-      const result = await getPuzzleTilesFromDb(locale);
-      if (!cancelled) setTiles(result);
-    }
-
-    load().catch((err) => {
-      if (!cancelled) setError(err instanceof Error ? err : new Error(String(err)));
-    });
-
-    return () => { cancelled = true; };
-  }, [locale]);
-
-  if (!tiles) {
-    return (
-      <div className="puzzle-loading" role="status" aria-label="Puzzle loading">
-        <p>{error ? 'Failed to load puzzle data.' : 'Loading puzzle data...'}</p>
-      </div>
-    );
-  }
+  const tiles = useMemo(() => buildPuzzleTiles(locale), [locale]);
 
   return <LanguagePuzzleTableLoaded locale={locale} tiles={tiles} />;
 }
