@@ -304,6 +304,14 @@ const languageRowsByLocale: Record<Locale, LanguageRow[]> = {
       whereItRuns: 'Compiled native binary via LLVM, or straight to WebAssembly without it. Any host builds for macOS, Linux, Windows, and WASI. Compiler written in Silk, self-hosting. Alpha, built by Julia.',
       mentalModel: 'A kitchen where every dish arrives with a printed card — what it is, how it can burn, what it borrows — and the head chef hands over every tool by name, then takes it back.',
     },
+    {
+      id: 'pith',
+      language: 'Pith',
+      coreQuestion: 'How small can a server language stay while still carrying its whole stack?',
+      philosophy: 'Python-shaped syntax, result types instead of exceptions, exhaustively checked enums, and green threads. The standard library is written in Pith itself, so the stack you debug is the stack you can read.',
+      whereItRuns: 'Compiles to native code and hosts its own compiler. The roughly 51,000-line standard library implements TLS 1.3, HTTP/2, gRPC, the Postgres wire protocol, and a regex engine in Pith itself. Built for writing servers.',
+      mentalModel: 'A ship whose engine room is written in the same ink as the bridge: when a pipe fails, you walk down and read the blueprint in the language you already speak.',
+    },
   ],
   zh: [
     {
@@ -553,6 +561,14 @@ const languageRowsByLocale: Record<Locale, LanguageRow[]> = {
       philosophy: '签名即契约：每个 effect 函数都写明返回什么、怎样失败（!）、需要什么（?）。每个值只有一个拥有者，没有隐藏堆，没有 GC',
       whereItRuns: '通过 LLVM 编译成本地二进制，或不经 LLVM 直接编到 WebAssembly。任何 host 都能为 macOS、Linux、Windows、WASI 构建。编译器用 Silk 写成、自举。Alpha，由 Julia 打造',
       mentalModel: '一间每道菜都附卡片的厨房——是什么、会怎么糊、借了什么——主厨按名字把工具交出去，再按名字收回来',
+    },
+    {
+      id: 'pith',
+      language: 'Pith',
+      coreQuestion: '一门服务器语言能多小，却仍然扛得住整套栈？',
+      philosophy: 'Python 形状的语法、用 result 类型代替异常、穷举检查的 enum、green thread 并发。标准库用 Pith 本身写成，要调试的栈就是能读懂的栈',
+      whereItRuns: '编译成本地代码，自己托管自己的编译器。约 5.1 万行的标准库用 Pith 本身实现 TLS 1.3、HTTP/2、gRPC、Postgres 线路协议和正则引擎。专为写服务器而生',
+      mentalModel: '一艘引擎舱和舰桥用同一种墨水写成的船：管道坏了，走下去就能用你本来说的语言读图纸',
     },
   ],
 };
